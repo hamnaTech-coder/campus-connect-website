@@ -1,0 +1,905 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F5EF;
+    color: #213024;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #213024;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #213024;
+}
+
+.nav-links a:hover {
+    color: #213024;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.login-btn,
+.register-btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+.login-btn {
+    color: #213024;
+}
+
+.register-btn {
+    background-color: #213024;
+    color: white;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #213024;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #233625;
+}
+
+.hero-description {
+    color: #233629;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.explore-btn {
+    text-decoration: none;
+    color: #233627;
+    border: 1px solid #223f24;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+/* About Section */
+.about {
+    background-color: white;
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.about h2,
+.features h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    color: #233628;
+}
+
+/* Features */
+.features {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 25px 18px;
+    border-radius: 10px;
+    border: 1px solid #E4E9E1;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+    color: #293a2b;
+}
+
+.feature-card p {
+    color: #213527;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    background-color: #253829;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+}
+
+/* ===== Improved Hero Section ===== */
+
+.hero {
+    min-height: 570px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 50px;
+    padding: 70px 8%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 4vw, 58px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero-description {
+    max-width: 520px;
+    line-height: 1.8;
+}
+
+.hero-note {
+    margin-top: 25px;
+    color: #78927A;
+    font-size: 14px;
+}
+
+/* Community Visual */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 390px;
+    background: #E7EDE4;
+    border-radius: 45% 45% 20px 20px;
+    padding: 35px;
+}
+
+.community-card {
+    background: white;
+    width: 100%;
+    max-width: 380px;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(52, 70, 56, 0.10);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #526F55;
+}
+
+.online-dot {
+    color: #78927A;
+}
+
+.community-card h2 {
+    font-size: 23px;
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+
+.community-card > p {
+    font-size: 13px;
+    color: #66736A;
+    margin-bottom: 22px;
+}
+
+.student-avatars {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.student-avatars span {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #DCE7DA;
+    color: #344638;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: -5px;
+    border: 2px solid white;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.student-avatars span:nth-child(2) {
+    background: #EADFD1;
+}
+
+.student-avatars span:nth-child(3) {
+    background: #DCE4EB;
+}
+
+.student-avatars span:nth-child(4) {
+    background: #78927A;
+    color: white;
+}
+
+.community-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-top: 1px solid #EAEFE8;
+    font-size: 13px;
+}
+
+.community-info p {
+    color: #8A948B;
+    font-size: 11px;
+}
+
+.community-info > span {
+    color: #78927A;
+    font-weight: bold;
+}
+
+.floating-note {
+    position: absolute;
+    bottom: 20px;
+    right: -15px;
+    background: white;
+    padding: 13px 18px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    color: #526F55;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Responsive Hero */
+
+@media (max-width: 768px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 55px 7%;
+    }
+
+    .hero-visual {
+        min-height: 350px;
+    }
+
+    .floating-note {
+        right: 5px;
+    }
+}
+
+/* ===== Authentication Pages ===== */
+
+.auth-container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 50px 10%;
+}
+
+.auth-brand {
+    max-width: 450px;
+}
+
+.auth-brand h1 {
+    font-size: 45px;
+    margin-top: 50px;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.auth-brand p {
+    color: #66736A;
+    line-height: 1.8;
+}
+
+.auth-form {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(55, 79, 60, 0.08);
+    max-width: 480px;
+    width: 100%;
+}
+
+.auth-form h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.form-subtitle {
+    color: #8A948B;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.auth-form label {
+    display: block;
+    margin-bottom: 7px;
+    margin-top: 16px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.auth-form input,
+.auth-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #DCE4DA;
+    border-radius: 7px;
+    outline: none;
+    background: #FCFCFA;
+    font-size: 14px;
+}
+
+.auth-form input:focus,
+.auth-form select:focus {
+    border-color: #273528;
+}
+
+.auth-submit {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 7px;
+    background: #78927A;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auth-submit:hover {
+    background: #273528;
+}
+
+.auth-switch {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 22px;
+}
+
+.auth-switch a {
+    color: #273528;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #273528;
+    font-size: 14px;
+}
+
+/* Authentication Responsive Design */
+
+@media (max-width: 768px) {
+
+    .auth-container {
+        grid-template-columns: 1fr;
+        padding: 35px 6%;
+        gap: 30px;
+    }
+
+    .auth-brand h1 {
+        font-size: 32px;
+        margin-top: 25px;
+    }
+
+    .auth-form {
+        padding: 25px;
+    }
+}
+
+/* ===== Student Dashboard ===== */
+
+.dashboard-page {
+    display: flex;
+    background: #F5F5EF;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 245px;
+    background: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    height: 100vh;
+    border-right: 1px solid #E8EDE6;
+}
+
+.sidebar .logo {
+    text-decoration: none;
+    margin-bottom: 45px;
+    font-size: 21px;
+}
+
+.sidebar-label {
+    font-size: 11px;
+    color: #9AA59A;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.side-link {
+    display: block;
+    padding: 13px 14px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    color: #526153;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.side-link:hover,
+.side-link.active {
+    background: #E7EDE4;
+    color: #344638;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+/* Main Area */
+
+.dashboard-main {
+    margin-left: 245px;
+    padding: 35px;
+    width: calc(100% - 245px);
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+    font-size: 27px;
+}
+
+.dashboard-header p {
+    color: #849084;
+    font-size: 14px;
+}
+
+.profile-shortcut {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #344638;
+    font-size: 14px;
+}
+
+.profile-avatar,
+.post-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #DCE7DA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #344638;
+    font-weight: bold;
+}
+
+/* Welcome Banner */
+
+.welcome-banner {
+    background: #DFE9DC;
+    padding: 35px;
+    border-radius: 13px;
+    margin-bottom: 25px;
+}
+
+.welcome-banner p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #67816A;
+    margin-bottom: 8px;
+}
+
+.welcome-banner h2 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.welcome-banner span {
+    font-size: 14px;
+    color: #66736A;
+}
+
+/* Statistics */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #E7EDE4;
+}
+
+.stat-card span {
+    font-size: 23px;
+}
+
+.stat-card h3 {
+    font-size: 13px;
+    color: #849084;
+    margin-top: 12px;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 25px;
+    margin-top: 5px;
+}
+
+/* Dashboard Content */
+
+.dashboard-content {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 22px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.section-heading h2,
+.panel-card h2 {
+    font-size: 18px;
+}
+
+.section-heading span {
+    color: #849084;
+    font-size: 12px;
+}
+
+.post-card,
+.panel-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #E7EDE4;
+    margin-bottom: 18px;
+}
+
+.post-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.post-author strong {
+    font-size: 14px;
+}
+
+.post-author p {
+    font-size: 11px;
+    color: #849084;
+}
+
+.post-avatar.second {
+    background: #EADFD1;
+}
+
+.post-text {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+.post-actions {
+    display: flex;
+    gap: 20px;
+    border-top: 1px solid #EDF0EB;
+    padding-top: 14px;
+}
+
+.post-actions button {
+    border: none;
+    background: none;
+    color: #67816A;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* Right Panel */
+
+.panel-card h2 {
+    margin-bottom: 20px;
+}
+
+.event-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 20px;
+}
+
+.event-date {
+    background: #E7EDE4;
+    color: #526F55;
+    padding: 12px 9px;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.event-item strong {
+    font-size: 13px;
+}
+
+.event-item p,
+.panel-card > p {
+    color: #849084;
+    font-size: 11px;
+}
+
+.panel-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #67816A;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+/* Dashboard Responsive */
+
+@media (max-width: 900px) {
+
+    .dashboard-content {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar .logo {
+        margin-bottom: 20px;
+    }
+
+    .dashboard-page {
+        flex-direction: column;
+    }
+
+    .dashboard-main {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-header {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}
+
+/* ===== Student Profile ===== */
+
+.profile-card {
+    background: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 13px;
+    border: 1px solid #E7EDE4;
+    margin-bottom: 25px;
+}
+
+.large-avatar {
+    width: 90px;
+    height: 90px;
+    background: #DCE7DA;
+    color: #344638;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin: 0 auto 15px;
+}
+
+.profile-card h2 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.profile-card p {
+    color: #849084;
+    font-size: 14px;
+}
+
+.profile-status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 14px;
+    background: #E7EDE4;
+    color: #526F55;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.profile-details {
+    background: white;
+    padding: 30px;
+    border-radius: 13px;
+    border: 1px solid #E7EDE4;
+}
+
+.profile-details h2 {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.detail-item label {
+    display: block;
+    color: #849084;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.detail-item p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #344638;
+}
+
+@media (max-width: 600px) {
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+}
+

@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Campus Connect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <a href="index.html" class="logo">
+            Campus<span>Connect</span>
+        </a>
+
+        <p class="sidebar-label">MENU</p>
+
+        <a href="dashboard.html" class="side-link active">
+            🏠 Dashboard
+        </a>
+
+        <a href="profile.html" class="side-link">
+            👤 My Profile
+        </a>
+
+        <a href="#community" class="side-link">
+            👥 Community
+        </a>
+
+        <a href="#events" class="side-link">
+            📅 Events
+        </a>
+
+        <a href="#resources" class="side-link">
+            📚 Resources
+        </a>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" class="side-link">
+                ↩ Logout
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Dashboard -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome to your student community!</p>
+            </div>
+
+            <a href="profile.html" class="profile-shortcut">
+                <span class="profile-avatar" id="profileInitial">S</span>
+                <span id="profileShortcutName">My Account</span>
+            </a>
+            <button id="logoutBtn" class="logout-btn">
+             Logout
+            </button>
+
+        </header>
+
+
+        <!-- Welcome Banner -->
+        <section class="welcome-banner">
+
+            <div>
+                <p>YOUR CAMPUS COMMUNITY</p>
+                <h2 id="welcomeName">Hello, Student! 👋</h2>
+                <span id="studentDetails">
+                Connect with others and explore what's happening.
+                </span>
+            </div>
+
+        </section>
+
+
+        <!-- Quick Statistics -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <span>👥</span>
+                <h3>Study Groups</h3>
+                <strong>12</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>📚</span>
+                <h3>Resources</h3>
+                <strong>48</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>📅</span>
+                <h3>Upcoming Events</h3>
+                <strong>5</strong>
+            </div>
+
+        </section>
+
+
+        <!-- Dashboard Content -->
+        <div class="dashboard-content">
+
+            <!-- Community Feed -->
+            <section class="feed-section" id="community">
+
+                <div class="section-heading">
+                    <h2>Community Feed</h2>
+                    <span>Recent Updates</span>
+                </div>
+
+                <div class="post-card">
+
+                    <div class="post-author">
+                        <div class="post-avatar">A</div>
+                        <div>
+                            <strong>Ahmed Khan</strong>
+                            <p>Computer Science · 4th Semester</p>
+                        </div>
+                    </div>
+
+                    <p class="post-text">
+                        Does anyone have good resources for
+                        learning Data Structures and Algorithms?
+                    </p>
+
+                    <div class="post-actions">
+                        <button type="button">♡ Like</button>
+                        <button type="button">Comment</button>
+                    </div>
+
+                </div>
+
+
+                <div class="post-card">
+
+                    <div class="post-author">
+                        <div class="post-avatar second">M</div>
+                        <div>
+                            <strong>Maryam Ali</strong>
+                            <p>Information Technology · 3rd Semester</p>
+                        </div>
+                    </div>
+
+                    <p class="post-text">
+                        Just shared my latest presentation
+                        notes. Hope they help everyone!
+                    </p>
+
+                    <div class="post-actions">
+                        <button type="button">♡ Like</button>
+                        <button type="button">Comment</button>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Right Panel -->
+            <aside class="dashboard-right">
+
+                <div class="panel-card" id="events">
+
+                    <h2>Upcoming Events</h2>
+
+                    <div class="event-item">
+                        <span class="event-date">15 DEC</span>
+                        <div>
+                            <strong>Tech Seminar</strong>
+                            <p>University Auditorium</p>
+                        </div>
+                    </div>
+
+                    <div class="event-item">
+                        <span class="event-date">18 DEC</span>
+                        <div>
+                            <strong>Programming Workshop</strong>
+                            <p>Computer Lab</p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="panel-card" id="resources">
+
+                    <h2>Quick Resources</h2>
+
+                    <p>Explore useful study materials.</p>
+
+                    <a href="#resources">Browse Resources →</a>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+</body>
+<script src="js/main.js"></script>
+</html>
